@@ -1,5 +1,22 @@
 https://chatgpt.com/c/6a1ccd97-f074-83ea-aeb4-383d5685504c
 
+### TLDR (discussion follows below)
+- Prompt 1: Resume → Aptitude JSON
+Model: Qwen3-14B Instruct (HF API)
+
+- Prompt 2: Aptitudes → Job ranking
+Model: same or slightly smaller Qwen variant
+
+Qwen-style instruction models are unusually strong at exactly what you’re doing:
+
+- structured JSON output
+- multi-step reasoning from documents
+- extracting latent traits (like “aptitudes”)
+- following complex prompts without drift
+- handling long-ish inputs (resumes)
+
+---
+
 ## Option 1: General-purpose embedding model + aptitude taxonomy
 
 Use a strong embedding model such as:
