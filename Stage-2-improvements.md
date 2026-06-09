@@ -1,1 +1,1 @@
-- Replace smolagents search agent with something like Tavily or Firecrawl.
+- Replace smolagents search agent / DDGS with something like Tavily or Firecrawl.
