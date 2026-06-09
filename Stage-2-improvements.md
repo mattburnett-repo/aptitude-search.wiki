@@ -1,0 +1,1 @@
+- Replace smolagents search agent with something like Tavily or Firecrawl.
